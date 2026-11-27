@@ -7,24 +7,8 @@ lista_suprema = []
 #Pegar os pokemons do arquivo txt
 pasta_pokemons = "pokemons.txt"
 
-#variáveis de verificação de quem tem o maior em cada stat
-maior_hp = 0
-pokemon_maior_hp = ""
-
-maior_ataque = 0
-pokemon_maior_ataque = ""
-
-maior_defesa = 0
-pokemon_maior_defesa = ""
-
-maior_sp_ataque = 0
-pokemon_maior_spatt = ""
-
-maior_sp_defesa = 0
-pokemon_maior_spdef = ""
-
-maior_velocidade = 0
-pokemon_maior_vel = ""
+#Lista dos stats
+lista_stats = ["hp", "ataque", "defesa", "sp ataque", "sp defesa", "velocidade"]
 
 #funçao que abre um arquivo
 def ler_pokelist(nome_lista):
@@ -90,6 +74,14 @@ def salvar_arquivo(ficha, qual_pokemon):
   texto_json = json.dumps(ficha, indent=4)
   caminho_final.write_text(texto_json)
 
+#Comparaçao dos status
+def verificar_status(lista_pokemons, stat):
+  pokemon_maior_stat = max(lista_pokemons, key=lambda item: item["stats"][stat] )
+  maior_valor = pokemon_maior_stat["stats"][stat ]
+  nome_pokemon = pokemon_maior_stat['nome']
+
+  return (nome_pokemon, maior_valor)
+
 #Fluxo principal do codigo
 poke_list = ler_pokelist(pasta_pokemons)
 
@@ -105,34 +97,10 @@ for cada_pokemon in poke_list:
 
   stats = ficha_do_pokemon["stats"]
 
-  #Verificação de quem tem o maior valor em cada status
-  if stats["hp"] > maior_hp:
-    maior_hp = stats["hp"]
-    pokemon_maior_hp = cada_pokemon
+for cada_status in lista_stats:
+  resultado = verificar_status (lista_suprema, cada_status)
 
-  if stats["ataque"] > maior_ataque:
-    maior_ataque = stats["ataque"]
-    pokemon_maior_ataque = cada_pokemon
+  print(f"O {resultado[0]} tem o maior status de {cada_status}")
 
-  if stats["defesa"] > maior_defesa:
-    maior_defesa = stats["defesa"]
-    pokemon_maior_defesa = cada_pokemon
 
-  if stats["sp ataque"] > maior_sp_ataque:
-    maior_sp_ataque = stats["sp ataque"]
-    pokemon_maior_spatt = cada_pokemon
-
-  if stats["sp defesa"] > maior_sp_defesa:
-    maior_sp_defesa = stats["sp defesa"]
-    pokemon_maior_spdef = cada_pokemon
-
-  if stats["velocidade"] > maior_velocidade:
-    maior_velocidade = stats["velocidade"]
-    pokemon_maior_vel = cada_pokemon
-
-print(f"O {pokemon_maior_hp} tem o maior HP")
-print(f"O {pokemon_maior_ataque} tem o maior Ataque")
-print(f"O {pokemon_maior_defesa} tem a maior Defesa")
-print(f"O {pokemon_maior_spatt} tem o maior Sp. Ataque")
-print(f"O {pokemon_maior_spdef} tem a maior Sp. Defesa")
-print(f"O {pokemon_maior_vel} tem a maior Velocidade")
+#print(lista_suprema)
