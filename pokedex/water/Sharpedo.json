@@ -1,0 +1,18 @@
+{
+    "nome": "sharpedo",
+    "altura": 18,
+    "peso": 888,
+    "tipo": [
+        "Sharpedo",
+        "water",
+        "dark"
+    ],
+    "stats": {
+        "hp": 70,
+        "ataque": 120,
+        "defesa": 40,
+        "sp ataque": 95,
+        "sp defesa": 40,
+        "velocidade": 95
+    }
+}

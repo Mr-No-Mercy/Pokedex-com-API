@@ -1,0 +1,18 @@
+{
+    "nome": "armaldo",
+    "altura": 15,
+    "peso": 682,
+    "tipo": [
+        "Armaldo",
+        "rock",
+        "bug"
+    ],
+    "stats": {
+        "hp": 75,
+        "ataque": 125,
+        "defesa": 100,
+        "sp ataque": 70,
+        "sp defesa": 80,
+        "velocidade": 45
+    }
+}

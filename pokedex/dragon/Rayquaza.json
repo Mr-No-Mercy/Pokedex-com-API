@@ -1,0 +1,18 @@
+{
+    "nome": "rayquaza",
+    "altura": 70,
+    "peso": 2065,
+    "tipo": [
+        "Rayquaza",
+        "dragon",
+        "flying"
+    ],
+    "stats": {
+        "hp": 105,
+        "ataque": 150,
+        "defesa": 90,
+        "sp ataque": 150,
+        "sp defesa": 90,
+        "velocidade": 95
+    }
+}

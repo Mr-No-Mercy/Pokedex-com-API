@@ -1,0 +1,18 @@
+{
+    "nome": "pelipper",
+    "altura": 12,
+    "peso": 280,
+    "tipo": [
+        "Pelipper",
+        "water",
+        "flying"
+    ],
+    "stats": {
+        "hp": 60,
+        "ataque": 50,
+        "defesa": 100,
+        "sp ataque": 95,
+        "sp defesa": 70,
+        "velocidade": 65
+    }
+}

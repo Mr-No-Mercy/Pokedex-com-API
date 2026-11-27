@@ -1,0 +1,18 @@
+{
+    "nome": "shiftry",
+    "altura": 13,
+    "peso": 596,
+    "tipo": [
+        "Shiftry",
+        "grass",
+        "dark"
+    ],
+    "stats": {
+        "hp": 90,
+        "ataque": 100,
+        "defesa": 60,
+        "sp ataque": 90,
+        "sp defesa": 60,
+        "velocidade": 80
+    }
+}

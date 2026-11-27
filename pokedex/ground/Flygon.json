@@ -1,0 +1,18 @@
+{
+    "nome": "flygon",
+    "altura": 20,
+    "peso": 820,
+    "tipo": [
+        "Flygon",
+        "ground",
+        "dragon"
+    ],
+    "stats": {
+        "hp": 80,
+        "ataque": 100,
+        "defesa": 80,
+        "sp ataque": 80,
+        "sp defesa": 80,
+        "velocidade": 100
+    }
+}

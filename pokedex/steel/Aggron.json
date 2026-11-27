@@ -1,0 +1,18 @@
+{
+    "nome": "aggron",
+    "altura": 21,
+    "peso": 3600,
+    "tipo": [
+        "Aggron",
+        "steel",
+        "rock"
+    ],
+    "stats": {
+        "hp": 70,
+        "ataque": 110,
+        "defesa": 180,
+        "sp ataque": 60,
+        "sp defesa": 60,
+        "velocidade": 50
+    }
+}

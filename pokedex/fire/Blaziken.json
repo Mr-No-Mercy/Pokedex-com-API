@@ -1,0 +1,18 @@
+{
+    "nome": "blaziken",
+    "altura": 19,
+    "peso": 520,
+    "tipo": [
+        "Blaziken",
+        "fire",
+        "fighting"
+    ],
+    "stats": {
+        "hp": 80,
+        "ataque": 120,
+        "defesa": 70,
+        "sp ataque": 110,
+        "sp defesa": 70,
+        "velocidade": 80
+    }
+}

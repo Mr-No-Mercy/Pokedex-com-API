@@ -1,0 +1,18 @@
+{
+    "nome": "metagross",
+    "altura": 16,
+    "peso": 5500,
+    "tipo": [
+        "Metagross",
+        "steel",
+        "psychic"
+    ],
+    "stats": {
+        "hp": 80,
+        "ataque": 135,
+        "defesa": 130,
+        "sp ataque": 95,
+        "sp defesa": 90,
+        "velocidade": 70
+    }
+}

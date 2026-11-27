@@ -1,0 +1,17 @@
+{
+    "nome": "glalie",
+    "altura": 15,
+    "peso": 2565,
+    "tipo": [
+        "Glalie",
+        "ice"
+    ],
+    "stats": {
+        "hp": 80,
+        "ataque": 80,
+        "defesa": 80,
+        "sp ataque": 80,
+        "sp defesa": 80,
+        "velocidade": 80
+    }
+}

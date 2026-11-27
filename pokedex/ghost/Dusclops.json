@@ -1,0 +1,17 @@
+{
+    "nome": "dusclops",
+    "altura": 16,
+    "peso": 306,
+    "tipo": [
+        "Dusclops",
+        "ghost"
+    ],
+    "stats": {
+        "hp": 40,
+        "ataque": 70,
+        "defesa": 130,
+        "sp ataque": 60,
+        "sp defesa": 130,
+        "velocidade": 25
+    }
+}

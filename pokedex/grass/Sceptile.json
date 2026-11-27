@@ -1,0 +1,17 @@
+{
+    "nome": "sceptile",
+    "altura": 17,
+    "peso": 522,
+    "tipo": [
+        "Sceptile",
+        "grass"
+    ],
+    "stats": {
+        "hp": 70,
+        "ataque": 85,
+        "defesa": 65,
+        "sp ataque": 105,
+        "sp defesa": 85,
+        "velocidade": 120
+    }
+}

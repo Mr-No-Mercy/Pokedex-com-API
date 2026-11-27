@@ -1,0 +1,18 @@
+{
+    "nome": "sableye",
+    "altura": 5,
+    "peso": 110,
+    "tipo": [
+        "Sableye",
+        "dark",
+        "ghost"
+    ],
+    "stats": {
+        "hp": 50,
+        "ataque": 75,
+        "defesa": 75,
+        "sp ataque": 65,
+        "sp defesa": 65,
+        "velocidade": 50
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "nome": "salamence",
+    "altura": 15,
+    "peso": 1026,
+    "tipo": [
+        "Salamence",
+        "dragon",
+        "flying"
+    ],
+    "stats": {
+        "hp": 95,
+        "ataque": 135,
+        "defesa": 80,
+        "sp ataque": 110,
+        "sp defesa": 80,
+        "velocidade": 100
+    }
+}

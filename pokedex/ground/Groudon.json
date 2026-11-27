@@ -1,0 +1,17 @@
+{
+    "nome": "groudon",
+    "altura": 35,
+    "peso": 9500,
+    "tipo": [
+        "Groudon",
+        "ground"
+    ],
+    "stats": {
+        "hp": 100,
+        "ataque": 150,
+        "defesa": 140,
+        "sp ataque": 100,
+        "sp defesa": 90,
+        "velocidade": 90
+    }
+}

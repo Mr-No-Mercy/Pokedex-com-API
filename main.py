@@ -1,16 +1,11 @@
-#importar o arquivo txt do drive
-
-from google.colab import drive
-drive.mount('/content/drive')
-
-!pip install request
 import requests
 import json
 from pathlib import Path
 
 lista_suprema = []
 
-pasta_pokemons = "/content/drive/MyDrive/Python/pokemons1.txt"
+#Pegar os pokemons do arquivo txt
+pasta_pokemons = "pokemons.txt"
 
 #variáveis de verificação de quem tem o maior em cada stat
 maior_hp = 0
@@ -40,6 +35,7 @@ def ler_pokelist(nome_lista):
 
   return poke_list
 
+#Função que pesquisa na API
 def buscar_ficha_pokemon(nome_do_pokemon):
 
   url = f"https://pokeapi.co/api/v2/pokemon/{nome_do_pokemon.lower()}"
@@ -82,6 +78,7 @@ def buscar_ficha_pokemon(nome_do_pokemon):
 
   return ficha
 
+#Salvamento de arquivos em json
 def salvar_arquivo(ficha, qual_pokemon):
   pasta_tipo = ficha["tipo"][1]
 
@@ -133,7 +130,6 @@ for cada_pokemon in poke_list:
     maior_velocidade = stats["velocidade"]
     pokemon_maior_vel = cada_pokemon
 
-#print(lista_suprema)
 print(f"O {pokemon_maior_hp} tem o maior HP")
 print(f"O {pokemon_maior_ataque} tem o maior Ataque")
 print(f"O {pokemon_maior_defesa} tem a maior Defesa")

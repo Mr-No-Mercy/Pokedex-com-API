@@ -1,0 +1,17 @@
+{
+    "nome": "hariyama",
+    "altura": 23,
+    "peso": 2538,
+    "tipo": [
+        "Hariyama",
+        "fighting"
+    ],
+    "stats": {
+        "hp": 144,
+        "ataque": 120,
+        "defesa": 60,
+        "sp ataque": 40,
+        "sp defesa": 60,
+        "velocidade": 50
+    }
+}

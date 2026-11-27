@@ -1,0 +1,18 @@
+{
+    "nome": "gardevoir",
+    "altura": 16,
+    "peso": 484,
+    "tipo": [
+        "Gardevoir",
+        "psychic",
+        "fairy"
+    ],
+    "stats": {
+        "hp": 68,
+        "ataque": 65,
+        "defesa": 65,
+        "sp ataque": 125,
+        "sp defesa": 115,
+        "velocidade": 80
+    }
+}
